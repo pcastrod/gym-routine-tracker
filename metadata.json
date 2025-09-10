@@ -1,0 +1,5 @@
+{
+  "name": "Gym Routine Tracker",
+  "description": "A mobile-first web application to create, manage, and track your workout routines. You can add custom exercises with images/GIFs and check off sets as you complete them.",
+  "requestFramePermissions": []
+}
